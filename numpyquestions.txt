@@ -1,0 +1,11 @@
+Day 1 Exercises (Hands-on)
+
+1)Create a 5×5 identity matrix
+
+2)Generate random marks for 10 students in 3 subjects, find average per student
+
+3)Slice [10,20,30,40,50] → pick elements 2nd to 4th
+
+4)Reshape numbers 0–11 into 3×4 table and flatten back
+
+5)Add 10 marks grace to [50,60,70,80] using broadcasting
